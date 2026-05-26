@@ -1,0 +1,24 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Or if you're using Tailwind v3, use these 3 lines instead: */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+  height: 100vh;
+}
+
+#root {
+  height: 100vh;
+  width: 100%;
+}

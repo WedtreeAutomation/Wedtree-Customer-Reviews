@@ -1,0 +1,8 @@
+flask
+flask-cors
+firebase-functions
+firebase-admin
+python-dotenv
+requests
+mssql-python
+dbutils
